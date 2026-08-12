@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this research artifact, please cite the associated paper."
+title: "Hardened Real-Estate Certificate Auction"
+type: software
+version: 1.0.0
+date-released: 2026-08-12
+repository-code: "https://github.com/fiit-ba/hardened-real-estate-auction"
+license: MIT
+authors:
+  - family-names: "Košťál"
+    given-names: "Kristián"
+  - family-names: "Hlinka"
+    given-names: "Matej"
+  - family-names: "Géci"
+    given-names: "Michal"
